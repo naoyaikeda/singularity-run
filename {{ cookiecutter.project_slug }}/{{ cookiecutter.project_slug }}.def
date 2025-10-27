@@ -1,0 +1,2 @@
+Bootstrap: docker
+From: {{ cookiecutter.base_image }}:{{ cookiecutter.base_image_tag }}
